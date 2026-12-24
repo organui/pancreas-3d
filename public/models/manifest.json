@@ -38,8 +38,8 @@
   },
   "runtime": {
     "file": "pancreas.glb",
-    "bytes": 883576,
-    "sha256": "f01c3c637f115f4c82d0c0ea042e1b8fe0658821a70782ec8a0086677df1f622"
+    "bytes": 199348,
+    "sha256": "189e2e85c02964026f005a1e8eef36d7b7ca9ae6bd8da2795091fbe8f05da3c5"
   },
   "structures": [
     {
